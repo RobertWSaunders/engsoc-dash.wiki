@@ -1,0 +1,22 @@
+## Phase 1 (approved), due August 31st 2017
+* To serve as a production-level EngSoc Apply replacement for the 2017-18 academic year
+* Initial ITS Security Audit
+* Deployment using cloud service
+* Integration with Queen's SSO
+* Email notification system
+* Management of Users, Organizations, Jobs, Job Postings, Job Applications, Interviews
+
+## Phase 2 (tentatively proposed for August 31st 2018 completion)
+* To extend the Dash functionality beyond an EngSoc Apply replacement, to begin serving as the one-stop hub for all EngSoc related activities
+* React native front-end integration
+* Mobile application
+* Extensive social media notification system
+* Events management
+* Payments processing
+* Emergent social-media capabilities
+
+## Phase 3 (tentatively proposed for August 31st 2019 completion)
+* To allow for further individual component based integration and open sourced development, to stretch Dash as an online utility for not just EngSoc affiliated students, but for all Queen's students
+* Expose Open API
+* Integration with Solus data
+* Integration with other 3rd party online tools (such as Dibs, QTap, etc)

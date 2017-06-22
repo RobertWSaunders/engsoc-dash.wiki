@@ -1,5 +1,5 @@
 ## Phase 1 (approved), due August 31st 2017
-* To serve as a production-level EngSoc Apply replacement for the 2017-18 academic year
+* To serve as a functional EngSoc Apply replacement for the 2017-18 academic year
 * Initial ITS Security Audit
 * Deployment using cloud service
 * Integration with Queen's SSO

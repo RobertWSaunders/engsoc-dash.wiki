@@ -8,4 +8,5 @@ Ensure that you have the latest version of Ruby and Rails, and postgresql, as we
 # Resources
 * [Project Proposal](https://github.com/RobertWSaunders/engsoc-dash/wiki/Project-Proposal)
 * [Project Timeline](https://github.com/RobertWSaunders/engsoc-dash/wiki/Project-Timeline)
+* [Queen's EngSoc](https://engsoc.queensu.ca/)
 * [Centric Dashboard](http://themicon.co/theme/centric/v1.7/html5jquery/app/)

@@ -20,3 +20,4 @@
 * Expose Open API
 * Integration with Solus data
 * Integration with other 3rd party online tools (such as Dibs, QTap, etc)
+* Functionality for top-level management and tracking of organization finances

@@ -5,4 +5,4 @@
 ## 2017
 * January - Peter Ju joins the project
 * April - Proof of Concept presented at the last EngSoc council meeting of the 2016-17 academic year
-* May - Project proposal and initial phase proposal is drafted and accepted
+* May - Project Proposal phase 1 is approved

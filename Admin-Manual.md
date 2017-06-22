@@ -1,5 +1,7 @@
 The Dash was built to adhere EngSoc's rules and regulations, including policies regarding hiring and interviewing. It relies on the presence of an Admin (usually held by EngSoc's Director of HR) in order to manually verify the contents of materials requesting to be posted. In order to carry out this job effectively, it is highly recommended the Admin has a good working knowledge of the system, its terminology, and capabilities.
 
+Because of the extensiveness of the Dash system, only non-obvious elements have been outlined in this document.
+
 # Models
 These object 'models' (Rails terminology) are designed, specified, and recommended to be utilized as the following.
 
@@ -24,3 +26,10 @@ There are 3 distinct permission levels, that are either granted directly from th
 * Has read/write access to everything on the system (ie. User profile information)
 
 _As a general rule of thumb, it is recommended to minimize the number of managers and admins, in order to minimize potential actions of malevolent intent_
+
+## Organizations
+The Organization model describes any and all organizations that are part of EngSoc, including the very own EngSoc Director Team.
+
+### Department
+There are the following departments that an organization can be filled under:
+> :conferences, :design_teams, :services, :clubs, :events, :communications, :internal_affairs, :academics, :community_outreach, :science_formal, :first_year, :orientation_week, :human_resources, :professional_development, :finance, :information_technology, :engineering_review_board, :directors

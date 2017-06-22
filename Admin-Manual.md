@@ -13,6 +13,7 @@ There are 3 distinct permission levels, that are either granted directly from th
 * Anyone that can be authenticated through Queen's SSO
 * Most basic level of Dash access
 * Can apply to job postings, can edit profiles, can hold any job they are hired for
+* Can submit for the creation of a new organization
 #### Manager
 * A student which belongs to an organization, that holds a job with a 'management' role
 * An organization must have at least 1 manager
@@ -31,5 +32,11 @@ _As a general rule of thumb, it is recommended to minimize the number of manager
 The Organization model describes any and all organizations that are part of EngSoc, including the very own EngSoc Director Team.
 
 ### Department
-There are the following departments that an organization can be filled under:
+These are the following departments that an organization can be filled under:
 > :conferences, :design_teams, :services, :clubs, :events, :communications, :internal_affairs, :academics, :community_outreach, :science_formal, :first_year, :orientation_week, :human_resources, :professional_development, :finance, :information_technology, :engineering_review_board, :directors
+An organization can only be part of one department. If an organization can fit into one or more departments, it is recommended to choose the most descriptive and suitable department.
+
+### Status
+An organization can be _waiting approval_, _active_, or _archived_. When a user submits a request to create a new organization, it will be _waiting approval_, in which if the Admin approves it, it will become _active_. If it appears the organization is no longer active, it can be _archived_ at the discretion of the Admin. Only managers of _active_ organizations can perform actions on the system.
+
+## Job

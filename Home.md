@@ -6,5 +6,5 @@ The Dash is built on Rails 5.0.1, using postgresql for all production, developme
 Ensure that you have the latest version of Ruby and Rails, and postgresql, as well as all their normal dependencies. Setting up the application is a fairly straightforward vanilla Rails experience.
 
 # Resources
-* 
+* [Project Timeline](https://github.com/RobertWSaunders/engsoc-dash/wiki/Project-Timeline)
 * [Centric Dashboard](http://themicon.co/theme/centric/v1.7/html5jquery/app/)

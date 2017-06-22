@@ -23,3 +23,4 @@ There are 3 distinct permission levels, that are either granted directly from th
 * Can approve job postings submitted by managers
 * Has read/write access to everything on the system (ie. User profile information)
 
+_As a general rule of thumb, it is recommended to minimize the number of managers and admins, in order to minimize potential actions of malevolent intent_

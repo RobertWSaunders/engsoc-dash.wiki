@@ -34,6 +34,7 @@ The Organization model describes any and all organizations that are part of EngS
 ### Department
 These are the following departments that an organization can be filled under:
 > :conferences, :design_teams, :services, :clubs, :events, :communications, :internal_affairs, :academics, :community_outreach, :science_formal, :first_year, :orientation_week, :human_resources, :professional_development, :finance, :information_technology, :engineering_review_board, :directors
+
 An organization can only be part of one department. If an organization can fit into one or more departments, it is recommended to choose the most descriptive and suitable department.
 
 ### Status

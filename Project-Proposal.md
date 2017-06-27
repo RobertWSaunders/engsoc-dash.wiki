@@ -1,10 +1,11 @@
-## Phase 1 (approved), due August 31st 2017
+## Phase 1 (approved)
 * To serve as a functional EngSoc Apply replacement for the 2017-18 academic year
 * Initial ITS Security Audit
 * Deployment using cloud service
 * Integration with Queen's SSO
 * Email notification system
 * Management of Users, Organizations, Jobs, Job Postings, Job Applications, Interviews
+* Scheduled for completion for August 31st 2017
 
 ## Phase 2
 * To extend the Dash functionality beyond an EngSoc Apply replacement, to begin serving as the one-stop hub for all EngSoc related activities

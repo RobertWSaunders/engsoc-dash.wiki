@@ -4,7 +4,7 @@
 * Deployment using cloud service
 * Integration with Queen's SSO
 * Email notification system
-* Management of Users, Organizations, Jobs, Job Postings, Job Applications, Interviews
+* Full Management & Administration capability of Users, Organizations, Jobs, Job Postings, Job Applications, Interviews
 * Scheduled for completion for August 31st 2017
 
 ## Phase 2

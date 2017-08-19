@@ -22,8 +22,11 @@ In the future, containerization will be investigated to simplify deployment and 
 
 ### 3. Branch the repository
 
-### 4. Tackle an issue or defect
+### 4a. Tackle an issue or defect
 Solving minor defects or small issues that have been logged against the app are a great way to get started and start small in trying to learn the code base. It is the best way to contribute as well, as it requires minimal understanding of business logic. Make sure the code style is consistent. Once you have solved an existing issue or defect, open a pull request. Upon review, your changes may be merged.
+
+### 4b. Write Tests
+If you're familiar with RSpec and/or Capybara, you can contribute by writing tests. Inquire about desired behaviour from one of the original authors.
 
 ### 5. Learn the code & App Logic 
 Read through the code base. Reach out to one of the original authors to maybe get a code walkthrough. Inquire about being a regular contributor to the project.

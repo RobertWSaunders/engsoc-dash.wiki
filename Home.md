@@ -4,6 +4,7 @@
 * [Project Proposal](https://github.com/RobertWSaunders/engsoc-dash/wiki/Project-Proposal)
 * [Project Timeline](https://github.com/RobertWSaunders/engsoc-dash/wiki/Project-Timeline)
 * [Admin Manual](https://github.com/RobertWSaunders/engsoc-dash/wiki/Admin-Manual)
+* [Developer Guide](https://github.com/RobertWSaunders/engsoc-dash/wiki/Developer-Guide)
 * [Queen's EngSoc](https://engsoc.queensu.ca/)
 * [Centric Dashboard](http://themicon.co/theme/centric/v1.7/html5jquery/app/)
 

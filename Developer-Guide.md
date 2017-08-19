@@ -28,5 +28,5 @@ Solving minor defects or small issues that have been logged against the app are 
 ### 5. Learn the code & App Logic 
 Read through the code base. Reach out to one of the original authors to maybe get a code walkthrough. Inquire about being a regular contributor to the project.
 
-### Disclaimer
+##### Disclaimer
 By contributing to this project, you yourself are subject to the MIT license. The original authors (Robert Saunders and Peter Ju) reserve all usage rights in monetizing the platform, or to change usage and access rights at any time at their sole discretion.
